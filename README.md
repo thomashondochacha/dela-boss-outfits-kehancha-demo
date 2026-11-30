@@ -152,9 +152,9 @@ These exist only to demonstrate the order dashboard. They are fictional.
 
 Only the details supplied for the proposal are used:
 
-- Phone: **+254 758 102 552**
-- Phone: **+254 707 421 337**
-- WhatsApp: **+254 758 102 552** (`+254758102552`)
+- Phone: **+254 793 295 830**
+- Phone: **+254 798 656 683**
+- WhatsApp: **+254 793 295 830** (`+254793295830`)
 - Location: **Kehancha, Migori County, Kenya**
 
 No opening hours, delivery coverage, social handles, email address, awards, history or testimonials have been invented. Where a detail was not supplied, the interface deliberately omits it or labels it as "to be confirmed".
@@ -244,7 +244,7 @@ Two caveats:
 1. The link only opens the user's own WhatsApp client/web page; this demo cannot verify that a message was sent.
 2. Before launch, the business must confirm the correct WhatsApp number, message wording and who will respond.
 
-The default is `+254758102552`, as supplied for this proposal.
+The default is `+254793295830`, as supplied for this proposal.
 
 ---
 

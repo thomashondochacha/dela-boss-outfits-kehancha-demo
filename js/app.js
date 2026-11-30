@@ -19,9 +19,9 @@
   const DEFAULT_SETTINGS = {
     storeName: 'DE LA BOSS OUTFITS',
     location: 'Kehancha, Migori County, Kenya',
-    phonePrimary: '+254 758 102 552',
-    phoneSecondary: '+254 707 421 337',
-    whatsapp: '+254758102552',
+    phonePrimary: '+254 793 295 830',
+    phoneSecondary: '+254 798 656 683',
+    whatsapp: '+254793295830',
     currency: 'KES',
     lowStockThreshold: 3,
     deliveryFee: 0,
@@ -230,7 +230,12 @@
 
   function getSettings() {
     const stored = read(KEYS.settings, {});
-    return Object.assign({}, DEFAULT_SETTINGS, stored && typeof stored === 'object' ? stored : {});
+    const merged = Object.assign({}, DEFAULT_SETTINGS, stored && typeof stored === 'object' ? stored : {});
+    // Migrate phone numbers saved by older preview builds.
+    if (merged.phonePrimary === '+254 758 102 552' || merged.phonePrimary === '+254758102552') merged.phonePrimary = DEFAULT_SETTINGS.phonePrimary;
+    if (merged.phoneSecondary === '+254 707 421 337' || merged.phoneSecondary === '+254707421337') merged.phoneSecondary = DEFAULT_SETTINGS.phoneSecondary;
+    if (merged.whatsapp === '+254758102552' || merged.whatsapp === '254758102552') merged.whatsapp = DEFAULT_SETTINGS.whatsapp;
+    return merged;
   }
 
   function saveSettings(settings) {

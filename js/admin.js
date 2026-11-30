@@ -1025,7 +1025,7 @@
     if (!location) return fail('Enter a location line for the footer and announcement area.', byId('settingsLocation'));
     if (!DB.validateKenyanPhone(phonePrimary)) return fail('Enter a valid Kenyan primary phone number.', byId('settingsPhonePrimary'));
     if (!DB.validateKenyanPhone(phoneSecondary)) return fail('Enter a valid Kenyan secondary phone number.', byId('settingsPhoneSecondary'));
-    if (!/^254\d{9}$/.test(whatsapp)) return fail('Enter a valid Kenyan WhatsApp number, for example 0758 102 552.', byId('settingsWhatsapp'));
+    if (!/^254\d{9}$/.test(whatsapp)) return fail('Enter a valid Kenyan WhatsApp number, for example 0793 295 830.', byId('settingsWhatsapp'));
     if (!Number.isFinite(lowStockThreshold) || lowStockThreshold < 0 || lowStockThreshold > 100) return fail('Low-stock threshold must be between 0 and 100.', byId('settingsLowStock'));
     if (!Number.isFinite(deliveryFee) || deliveryFee < 0) return fail('Delivery fee must be zero or a positive number.', byId('settingsDeliveryFee'));
 
