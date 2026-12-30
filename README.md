@@ -380,3 +380,8 @@ Interface icons are inline SVG drawn for this project. The monogram and favicon 
 This project is a **demonstration and proposal only**. It is not affiliated with, authorised by, or an official representation of DE LA BOSS OUTFITS. All business details are included solely as context supplied for the proposal. Sample products, prices, orders, customers and analytics are fictional. No commercial transaction, booking, message or payment takes place.
 
 © 2026 Thomas Hondo Chacha. Demonstration concept.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
